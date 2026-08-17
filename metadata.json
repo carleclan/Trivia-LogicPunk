@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic AI Host Trivia Showdown",
+  "description": "An interactive live trivia game show hosted by custom AI personalities with speech, real-time voice chat, and search-grounded questions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
